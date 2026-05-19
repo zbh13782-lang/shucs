@@ -1,0 +1,138 @@
+# 编译原理
+
+## 📂 文件夹结构
+
+```
+hermes.md
+实验/
+  《编译原理》课程实验报告撰写提纲(2020).doc
+  《编译原理》课程实验报告撰写提纲.docx
+  《编译原理》课程实验指导书.pdf
+试卷/
+  2009-2010A卷.pdf
+  2009-2010A卷答案.pdf
+  2009-2010B卷.pdf
+  2009-2010B卷答案.pdf
+  2016-2017春A卷含答案.pdf
+  《编译原理》复习题.pdf
+  《编译原理》练习题.pdf
+  复习提纲.md
+  编译原理复习.pdf
+课本/
+课程作业/
+  习题/
+    习题分析2.ppt
+    习题分析3.doc
+    习题分析4.ppt
+    习题分析6.ppt
+  编译原理习题与解析无关书籍.pdf
+课程笔记/
+课程资料/
+  experiment/
+    test1/
+      input.txt
+      input2.txt
+      output/
+        test1.exe
+        test2.exe
+      test1.cpp
+      test2.cpp
+    test2/
+      CMakeLists.txt
+      build/
+        CMakeCache.txt
+        CMakeFiles/
+          3.31.3/
+            CMakeCCompiler.cmake
+            CMakeCXXCompiler.cmake
+            CMakeDetermineCompilerABI_C.bin
+            CMakeDetermineCompilerABI_CXX.bin
+            CMakeRCCompiler.cmake
+            CMakeSystem.cmake
+            CompilerIdC/
+              CMakeCCompilerId.c
+              a.exe
+            CompilerIdCXX/
+              CMakeCXXCompilerId.cpp
+              a.exe
+          CMakeConfigureLog.yaml
+          ShowIncludes/
+            foo.h
+            main.c
+          TargetDirectories.txt
+          cmake.check_cache
+          feature_tests.bin
+          rules.ninja
+          test_program.dir/
+            src/
+              CodeGenerator.cc.obj
+              Lexer.cpp.obj
+              Parser.cpp.obj
+              SemanticAnalyzer.cc.obj
+              SymbolTable.cc.obj
+            tests/
+              test.cpp.obj
+        build.ninja
+        cmake_install.cmake
+        compile_commands.json
+        test_program.exe
+        test_program.pdb
+      include/
+        CodeGenerator.h
+        Lexer.h
+        Parser.h
+        SemanticAnalyzer.h
+        SymbolTable.h
+        Utils.h
+      input.txt
+      input2.txt
+      others/
+        CiFaFenXi.py
+      output.txt
+      src/
+        CodeGenerator.cc
+        Lexer.cpp
+        Parser.cpp
+        SemanticAnalyzer.cc
+        SymbolTable.cc
+      tests/
+        test.cpp
+    test3/
+      main.cc
+    《编译原理》课程实验指导书(2016).pdf
+    编译原理实验报告/
+      experiment-2.pdf
+      experiment-3.pdf
+      experiment-4.pdf
+      experiment-5.pdf
+  《编译原理》课程教学大纲(2020).pdf
+  期末报告.pdf
+  编译原理 思维导图.pdf
+  编译原理（龙书）.pdf
+  课件/
+    LR分析法.ppt
+    pdf/
+      LR分析法.pdf
+      引论.pdf
+      文法和语言.pdf
+      自底向上优先分析法.pdf
+      自顶向下语法分析方法.pdf
+      词法分析.pdf
+      语法制导的语义计算.pdf
+      静态语义分析和中间代码生成.pdf
+    代码优化和目标代码生成.ppt
+    引论.ppt
+    文法和语言.ppt
+    自底向上优先分析法.ppt
+    自顶向下语法分析方法.ppt
+    词法分析.ppt
+    语法制导的语义计算.ppt
+    静态语义分析和中间代码生成.ppt
+```
+
+## 📊 内容统计
+
+- **试卷**: 9 个文件
+- **课程资料**: 106 个文件
+- **课程作业**: 5 个文件
+- **实验**: 3 个文件

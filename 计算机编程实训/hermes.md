@@ -1,0 +1,87 @@
+# 计算机编程实训
+
+## 📂 文件夹结构
+
+```
+2020-2021夏季学期《计算机编程实训》/
+  2020-2021夏季学期《计算机编程实训》课程方案20210613.docx
+  README.md
+  lv计算机编程实训源代码+小论文/
+    README.md
+    SortShow排序秀/
+      Data.txt
+      Debug/
+        Data.txt
+        Main.o
+        SortA.o
+        SortShow.exe
+        SortShow.o
+        Sorts_Show.o
+      Main.cpp
+      Main.o
+      Release/
+        Data.txt
+        Main.o
+        SortA.o
+        SortShow.exe
+        SortShow.o
+        Sorts_Show.o
+      SortA.cpp
+      SortA.h
+      SortShow.cpp
+      SortShow.h
+      SortShow.mdsp
+      SortShow.msp
+      Sorts_Show.cpp
+    Sorts/
+      Debug/
+        Main.o
+        MyRand.o
+        Open.bat
+        Score.o
+        SortString.o
+        Sorts.exe
+        cr.txt
+        input.txt
+        results.txt
+        results.xlsx
+        results_debug.txt
+        run.bat
+      Main.cpp
+      MyRand.cpp
+      MyRand.h
+      Release/
+        Main.o
+        MyRand.o
+        Open.bat
+        Score.o
+        SortString.o
+        Sorts.exe
+        cr.txt
+        input.txt
+        results.txt
+        results.xlsx
+        results_release.txt
+        run.bat
+      Score.cpp
+      Score.h
+      SortString.cpp
+      SortString.h
+      Sorts.h
+      Sorts.mdsp
+      Sorts.msp
+      新建文本文档.txt
+    小组报告.docx
+    测试数据/
+      全部测试数据.txt
+      冒泡优化1测试数据.txt
+      冒泡优化2测试数据.txt
+      归并排序测试数据.txt
+      选择排序测试数据.txt
+  相关资料/
+    KbMIDI.zip
+    SortShow排序秀.zip
+    Sorts.zip
+    Statistics.zip
+hermes.md
+```
