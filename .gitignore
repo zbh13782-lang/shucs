@@ -1,0 +1,51 @@
+# Large binary files
+*.pdf
+*.PDF
+*.ppt
+*.pptx
+*.PPT
+*.PPTX
+*.doc
+*.docx
+*.DOC
+*.DOCX
+*.rar
+*.RAR
+*.zip
+*.ZIP
+*.7z
+*.exe
+*.dll
+*.so
+*.dylib
+*.tar
+*.gz
+*.bz2
+*.xz
+
+# Compiled output
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.dSYM/
+output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/
+
+# Build
+build/
+cmake-build-*/
