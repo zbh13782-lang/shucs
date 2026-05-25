@@ -1,31 +1,156 @@
 #ifndef __QUICK_SORT_H__
 #define __QUICK_SORT_H__
 
-#include "Assistance.h"				// ¸¨ÖúÈí¼ş°ü
-template <class ElemType>
-void QuickSort(ElemType elem[], int low, int high, int n)
-// ²Ù×÷½á¹û:¶ÔÊı×éelem[low .. high]ÖĞµÄÔªËØ½øĞĞ¿ìËÙÅÅĞò
-{
-    ElemType e = elem[low];				// È¡ÊàÖáÔªËØ 
-    int i = low, j = high;
-	while (i < j)	{
-		while (i < j && elem[j] >= e)	// Ê¹jÓÒ±ßµÄÔªËØ²»Ğ¡ÓÚÊàÖáÔªËØ
-			j--;
-		if (i < j)
-            elem[i++] = elem[j];
+#include "Assistance.h"
+#include <stack>
+#include <utility>
+using namespace std;
 
-		while (i < j && elem[i] <= e)	// Ê¹i×ó±ßµÄÔªËØ²»´óÓÚÊàÖáÔªËØ
+template <class ElemType>
+void SmallSort(ElemType elem[], int low, int high)
+{
+	int len = high - low + 1;
+	if (len <= 1) return;
+	if (len == 2) {
+		if (elem[low] > elem[high]) {
+			ElemType tmp = elem[low]; elem[low] = elem[high]; elem[high] = tmp;
+		}
+	} else { // len == 3
+		if (elem[low] > elem[low + 1]) {
+			ElemType tmp = elem[low]; elem[low] = elem[low + 1]; elem[low + 1] = tmp;
+		}
+		if (elem[low + 1] > elem[high]) {
+			ElemType tmp = elem[low + 1]; elem[low + 1] = elem[high]; elem[high] = tmp;
+		}
+		if (elem[low] > elem[low + 1]) {
+			ElemType tmp = elem[low]; elem[low] = elem[low + 1]; elem[low + 1] = tmp;
+		}
+	}
+}
+
+template <class ElemType>
+void Median3(ElemType elem[], int low, int high)
+{
+	int mid = low + (high - low) / 2;
+	if (elem[low] > elem[mid]) {
+		ElemType tmp = elem[low]; elem[low] = elem[mid]; elem[mid] = tmp;
+	}
+	if (elem[low] > elem[high]) {
+		ElemType tmp = elem[low]; elem[low] = elem[high]; elem[high] = tmp;
+	}
+	if (elem[mid] > elem[high]) {
+		ElemType tmp = elem[mid]; elem[mid] = elem[high]; elem[high] = tmp;
+	}
+	// å°†ä¸­é—´å€¼ï¼ˆæ¢è½´ï¼‰æ”¾åˆ°elem[low]
+	ElemType tmp = elem[low]; elem[low] = elem[mid]; elem[mid] = tmp;
+}
+
+template <class ElemType>
+int Partition(ElemType elem[], int low, int high, bool &swapped)
+{
+	swapped = false;
+	Median3(elem, low, high);
+	ElemType e = elem[low];
+	int i = low, j = high;
+	while (i < j) {
+		while (i < j && elem[j] >= e)
+			j--;
+		if (i < j) {
+			elem[i++] = elem[j];
+			swapped = true;
+		}
+		while (i < j && elem[i] <= e)
 			i++;
-		if (i < j)
-            elem[j--] = elem[i];
+		if (i < j) {
+			elem[j--] = elem[i];
+			swapped = true;
+		}
 	}
 	elem[i] = e;
-    cout << "ÅÅĞòÇø¼ä£º" << low << "--" << high << ";ÖĞÊàÎ»ÖÃÎª£º" << i << endl; 
-    Display(elem, n);
-    cout << endl;
-    if (low < i-1)	QuickSort(elem, low, i - 1, n);		// ¶Ô×Ó±íelem[low, i - 1]µİ¹éÅÅĞò
-	if (i + 1 < high) QuickSort(elem, i + 1, high, n);	// ¶Ô×Ó±íelem[i + 1, high]µİ¹éÅÅĞò
+	return i;
+}
+
+template <class ElemType>
+void QuickSortRec(ElemType elem[], int low, int high, int n)
+// é€’å½’å¿«é€Ÿæ’åº
+{
+	ElemType e = elem[low];
+	int i = low, j = high;
+	while (i < j) {
+		while (i < j && elem[j] >= e)
+			j--;
+		if (i < j)
+			elem[i++] = elem[j];
+		while (i < j && elem[i] <= e)
+			i++;
+		if (i < j)
+			elem[j--] = elem[i];
+	}
+	elem[i] = e;
+	
+	
+	
+	if (low < i - 1)  QuickSortRec(elem, low, i - 1, n);
+	if (i + 1 < high) QuickSortRec(elem, i + 1, high, n);
+}
+
+template <class ElemType>
+void QuickSort(ElemType elem[], int low, int high, int n)
+// éé€’å½’å¿«é€Ÿæ’åº
+{
+	stack<pair<int, int> > stk;
+	stk.push(make_pair(low, high));
+
+	while (!stk.empty()) {
+		pair<int, int> range = stk.top(); stk.pop();
+		int l = range.first, h = range.second;
+
+		if (l >= h) continue;
+
+		// é•¿åº¦<=3ï¼Œç›´æ¥æ’åº
+		if (h - l + 1 <= 3) {
+			SmallSort(elem, l, h);
+	
+			Display(elem, n);
+			cout << endl;
+			continue;
+		}
+
+		bool swapped;
+		int pivotIndex = Partition(elem, l, h, swapped);
+
+
+
+
+		int leftLen  = pivotIndex - 1 - l;
+		int rightLen = h - (pivotIndex + 1);
+
+		// çŸ­å­è¡¨ä¼˜å…ˆï¼šå…ˆå¤„ç†çŸ­çš„å­åŒºé—´ï¼Œé•¿çš„å‹æ ˆ
+		int shortLow, shortHigh, longLow, longHigh;
+		if (leftLen <= rightLen) {
+			shortLow = l;            shortHigh = pivotIndex - 1;
+			longLow  = pivotIndex + 1; longHigh = h;
+		} else {
+			shortLow = pivotIndex + 1; shortHigh = h;
+			longLow  = l;            longHigh = pivotIndex - 1;
+		}
+
+		// è¾ƒé•¿å­åŒºé—´å‹æ ˆï¼ˆåå¤„ç†ï¼‰
+		if (longLow < longHigh) {
+			stk.push(make_pair(longLow, longHigh));
+		}
+
+		// è¾ƒçŸ­å­åŒºé—´ï¼šé•¿åº¦<=3ç›´æ¥æ’åºï¼Œå¦åˆ™å‹æ ˆ
+		if (shortLow < shortHigh) {
+			if (shortHigh - shortLow + 1 <= 3) {
+				SmallSort(elem, shortLow, shortHigh);
+
+		
+			} else {
+				stk.push(make_pair(shortLow, shortHigh));
+			}
+		}
+	}
 }
 
 #endif
-

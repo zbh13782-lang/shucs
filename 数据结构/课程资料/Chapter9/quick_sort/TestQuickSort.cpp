@@ -1,15 +1,15 @@
-#include "QuickSort.h"			// ¿ìËÙÅÅĞòËã·¨
+#include "QuickSort.h"			// å¿«é€Ÿæ’åºç®—æ³•
 
 int main(void)
 {
 	int a[] = {55, 63, 38, 21, 63, 92, 16, 46, 87, 72};
 	int n = 10;
-	cout << "ÅÅĞòÇ°:";
-	Display(a, n);				 
-	QuickSort(a, 0, n - 1, n);	
-	cout << "ÅÅĞòºó:";
+	cout << "æ’åºå‰:";
+	Display(a, n);
+	QuickSort(a, 0, n - 1, n);
+	cout << "æ’åºå:";
 	Display(a, n);				
 
-	system("PAUSE");			
+	//system("PAUSE");
 	return 0;					
 }

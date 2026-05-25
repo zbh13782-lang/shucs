@@ -1,31 +1,29 @@
-#include "LinkBubbleSort.h"		// ¾²Ì¬Á´±íÉÏµÄÑ¡ÔñÅÅÐòËã·¨
+#include "LinkBubbleSort.h"		// é™æ€é“¾è¡¨ä¸Šçš„é€‰æ‹©æŽ’åºç®—æ³•
 
 int main(void)
 {
 	int a[] = {55, 63, 38, 21, 63, 92, 16, 46, 87, 72};
 	int n = 10, p;
-    Node<int> *table;              	// ¾²Ì¬Á´±í
+	Node<int> *table;              	// é™æ€é“¾è¡?
 
-    table = new Node<int>[n + 1];
-    for (p = 1; p <= n; p++){		// ¸ù¾ÝÊý×éaÖÐµÄÔªËØ¹¹Ôì³õÊ¼¾²Ì¬Á´±í 
-        table[p].data = a[p - 1];
-        table[p - 1].next = p;
-    }
-    table[n].next = -1;
+	table = new Node<int>[n + 1];
+	for (p = 1; p <= n; p++){		// æ ¹æ®æ•°ç»„aä¸?çš„å…ƒç´ æž„é€ åˆå§‹é™æ€é“¾è¡?
+		table[p].data = a[p - 1];
+		table[p - 1].next = p;
+	}
+	table[n].next = -1;
 
-	
-	cout << "ÅÅÐòÇ°:";
-    for (p = table[0].next; p != -1; p = table[p].next)
-        cout << table[p].data << "   ";
-    cout << endl;  
-      
-	LinkBullbleSort(table, n);		// ¾²Ì¬Á´±íÉÏµÄÑ¡ÔñÅÅÐò
-	
-	cout << "ÅÅÐòºó:";
-    for (p = table[0].next; p != -1; p = table[p].next)
-        cout << table[p].data << "   ";
-    cout << endl;    
 
-	system("PAUSE");				
-	return 0;						
+	cout << "æŽ’åºå‰?:";
+	for (p = table[0].next; p != -1; p = table[p].next)
+		cout << table[p].data << "   ";
+	cout << endl;
+
+	LinkBullbleSort(table, n);		// é™æ€é“¾è¡¨ä¸Šçš„é€‰æ‹©æŽ’åº
+
+	cout << "æŽ’åºå?:";
+	for (p = table[0].next; p != -1; p = table[p].next)
+		cout << table[p].data << "   ";
+	cout << endl;
+	return 0;
 }
