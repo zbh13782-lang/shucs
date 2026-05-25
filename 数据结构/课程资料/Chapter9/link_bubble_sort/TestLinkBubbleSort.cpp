@@ -1,4 +1,4 @@
-#include "LinkSelectionSort.h"		// 静态链表上的选择排序算法
+#include "LinkBubbleSort.h"		// 静态链表上的选择排序算法
 
 int main(void)
 {
@@ -19,7 +19,7 @@ int main(void)
         cout << table[p].data << "   ";
     cout << endl;  
       
-	LinkSelectionSort(table);		// 静态链表上的选择排序
+	LinkBullbleSort(table, n);		// 静态链表上的选择排序
 	
 	cout << "排序后:";
     for (p = table[0].next; p != -1; p = table[p].next)

@@ -30,7 +30,9 @@ public:
   	ClosedHashTable(int size, int divisor);			// 构造函数
   	~ClosedHashTable();								// 析造函数
   	void Traverse(void (*Visit)(const ElemType &)) const;	// 遍历散列表
-	int Search(const KeyType &key) const ;	    // 查寻关键字为key的元素的下标 
+	int Search(const KeyType &key) const ;	    // 查寻关键字为key的元素的下标
+	int SearchWithProbe(const KeyType &key, int &probes) const; // 查寻并返回探测次数
+	Status InsertWithProbe(const ElemType &e, int &probes);    // 插入并返回探测次数
 	Status Insert(const ElemType &e);				// 插入元素e
 	bool Delete(const KeyType &key);			// 删除关键字为key的元素
   	ClosedHashTable(const ClosedHashTable<ElemType, KeyType> &t);	// 复制构造函数
@@ -107,47 +109,76 @@ void ClosedHashTable<ElemType, KeyType>::Traverse(void (*Visit)(const ElemType &
 
 template <class ElemType, class KeyType>
 int ClosedHashTable<ElemType, KeyType>::Search(const KeyType &key) const
-// 操作结果: 查寻关键字为key的元素的值,如果查找成功,返回元素在数组的下标,否则返回-1. 
+// 操作结果: 查寻关键字为key的元素的值,如果查找成功,返回元素在数组的下标,否则返回-1.
 {
 	int c = 0;							// 冲突次数
-	int i = H(key);						// 元素的哈希函数值 
+	int i = H(key);						// 元素的哈希函数值
 
-	while (c < maxSize &&	((tag[i] == USE && ht[i] != key) || tag[i] == DELETE))					
+	while (c < maxSize &&	((tag[i] == USE && ht[i] != key) || tag[i] == DELETE))
 		// 冲突次数应小于maxSize且元素ht[pos]非空且关键字值不等
 		i = Collision(key, ++c);		// 求得下一个探查地址
 
 	if (c >= maxSize || tag[i] == EMPTY)
-		return -1;						// 查找失败，返回-1 
-	else 	
-		return i;						// 查找成功，返回元素在数组中的下标 
+		return -1;						// 查找失败，返回-1
+	else
+		return i;						// 查找成功，返回元素在数组中的下标
 }
 
 template <class ElemType, class KeyType>
-Status ClosedHashTable<ElemType, KeyType>::Insert(const ElemType &e)
-// 操作结果: 在散列表中插入数据元素e,插入成功返回true,否则返回false
+int ClosedHashTable<ElemType, KeyType>::SearchWithProbe(const KeyType &key, int &probes) const
+// 操作结果: 查寻关键字为key的元素,返回下标, probes返回探测次数(含成功那次)
 {
-   int c = 0;							// 冲突次数
-   int i = H(e);						// 元素的哈希函数值 
-   int k = -1;                     	// 插入位置 
+	int c = 0;							// 冲突次数
+	int i = H(key);						// 元素的哈希函数值
+	probes = 1;							// 首次探测
 
-   while (c < maxSize &&	((tag[i] == USE && ht[i] != e) || tag[i] == DELETE)) {					
-      // 冲突次数应小于maxSize且元素ht[i]非空且关键字值不等
-      if (k == -1 && tag[i] == DELETE)
-         k = i;
-      i = Collision(e, ++c);		//求得下一个探查地址
-   }
+	while (c < maxSize &&	((tag[i] == USE && ht[i] != key) || tag[i] == DELETE))
+	{
+		i = Collision(key, ++c);		// 求得下一个探查地址
+		probes++;
+	}
 
-	if (c >= maxSize && k == -1)	   // 冲突次数应大于等于maxSize，说明哈希表已经放满 
-		 return OVER_FLOW;
+	if (c >= maxSize || tag[i] == EMPTY)
+		return -1;						// 查找失败，返回-1
+	else
+		return i;						// 查找成功，返回元素在数组中的下标
+}
+
+template <class ElemType, class KeyType>
+Status ClosedHashTable<ElemType, KeyType>::InsertWithProbe(const ElemType &e, int &probes)
+// 操作结果: 在散列表中插入数据元素e,并返回探测次数(含成功/终止那次)
+{
+	int c = 0;							// 冲突次数
+	int i = H(e);						// 元素的哈希函数值
+	int k = -1;							// 插入位置
+	probes = 1;
+
+	while (c < maxSize && ((tag[i] == USE && ht[i] != e) || tag[i] == DELETE)) {
+		if (k == -1 && tag[i] == DELETE)
+			k = i;
+		i = Collision(e, ++c);			// 求得下一个探查地址
+		probes++;
+	}
+
+	if (c >= maxSize && k == -1)
+		return OVER_FLOW;
 	else if (tag[i] == USE && ht[i] == e)
 		return ENTRY_FOUND;
-	else {		// 查找失败，则插入元素
+	else {
 		if (k == -1)
 			k = i;
 		ht[k] = e;
 		tag[k] = USE;
 		return SUCCESS;
 	}
+}
+
+template <class ElemType, class KeyType>
+Status ClosedHashTable<ElemType, KeyType>::Insert(const ElemType &e)
+// 操作结果: 在散列表中插入数据元素e,插入成功返回true,否则返回false
+{
+	int probes = 0;
+	return InsertWithProbe(e, probes);
 }
 
 template <class ElemType, class KeyType>
@@ -200,6 +231,7 @@ operator=(const ClosedHashTable<ElemType, KeyType> &t)
 }
 
 template <class ElemType, class KeyType>
+//线性探测实现
 class ClosedHashTableByOnce : public ClosedHashTable<ElemType, KeyType>
 {
 protected:
@@ -217,6 +249,7 @@ public:
 
 template <class ElemType, class KeyType>
 class ClosedHashTableByTwice : public ClosedHashTable<ElemType, KeyType>
+//二次探测实现
 {
 protected:
 	int Collision(KeyType key, int i) const

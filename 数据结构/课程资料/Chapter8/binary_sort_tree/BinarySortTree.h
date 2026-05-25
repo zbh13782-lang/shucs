@@ -300,12 +300,12 @@ BinTreeNode<ElemType> *BinarySortTree<ElemType>::Find(const ElemType &key,
 	
 	while (p != NULL && p->data != key)	{	// 查找关键字为key的结点
 		if (key < p->data)	{	// key更小,在左子树上进行查找
-	        cout << "比" << p->data << "小" << endl;
+	        
 			f = p;
 			p = p->leftChild;
 		}
 		else		{	// key更大,在右子树上进行查找
-	        cout << "比" << p->data << "大" << endl;
+	        
 			f = p;
 			p = p->rightChild;
 		}
@@ -327,7 +327,7 @@ bool BinarySortTree<ElemType>::Insert(const ElemType &e)
 {
 	BinTreeNode<ElemType> *f;		// 指向被查找结点的双亲
 
-	cout << "插入数据元素" << e <<"的搜索过程：" << endl;
+	
 	if (Find(e, f) == NULL)	{	    // 查找失败, 插入成功
 		BinTreeNode<ElemType> *p;	// 插入的新结点
 		p = new BinTreeNode<ElemType>(e);
