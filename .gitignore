@@ -1,33 +1,17 @@
-# Large binary files
-*.pdf
-*.PDF
-*.ppt
-*.pptx
-*.PPT
-*.PPTX
-*.doc
-*.docx
-*.DOC
-*.DOCX
-*.rar
-*.RAR
-*.zip
-*.ZIP
-*.7z
-*.exe
-*.dll
-*.so
-*.dylib
-*.tar
-*.gz
-*.bz2
-*.xz
+# Oversized files (>95MB, GitHub limit)
+/计算机组成原理/机组一/chp5 中央处理器-final.pptx
+/计算机组成原理/机组一/chp5 中央处理器-final.pdf
+/软件工程/课本/软件工程导论 第6版.pdf
+
+# Python virtual environments
+*.venv/
+__pycache__/
 
 # Compiled output
-*.o
+*.ilk
+*.pdb
 *.obj
 *.out
-*.exe
 *.app
 *.dSYM/
 output/
