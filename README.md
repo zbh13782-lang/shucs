@@ -1,12 +1,10 @@
-# SHU CS 课程资料
+# 自用课程资料备份
 
 ![C++11](https://img.shields.io/badge/C++-11+-00599C?logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-99-A8B9CC?logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-8-ED8B00?logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Standard-4479A1?logo=mysql&logoColor=white)
-
-如有缺漏，可以联系我~
 
 ---
 
@@ -50,6 +48,8 @@
 | [组合数学](组合数学/) | — | 课程资料 |
 | [概率论](概率论/) | — | 课程资料 |
 | [大学物理](大学物理/) | — | 课程资料 |
+| [微积分](微积分/) | — | [试卷](微积分/微积分1/试卷/) |
+| [数值代数与计算方法](数值代数与计算方法/) | — | [试卷](数值代数与计算方法/数值代数与计算方法-试卷.pdf) |
 
 ### 语言与编程基础
 
@@ -57,6 +57,7 @@
 | --- | --- | --- |
 | [C 语言](C语言/) | `C` | 复习题、试卷 |
 | [JAVA 程序设计](JAVA程序设计/) | `Java` | 课程资料 |
+| [计算机编程实训](计算机编程实训/) | `C++` `Qt` | [课程资料](计算机编程实训/2020-2021夏季学期《计算机编程实训》/) |
 | [面向对象](面向对象/) | `C++` | [试卷](面向对象/试卷/)、[实验](面向对象/实验/) |
 
 ### 通识与实践
@@ -67,6 +68,8 @@
 | [大数据从理论到实践 A](大数据从理论到实践A/) | — | 课程资料 |
 | [实用计算机英语](实用计算机英语/) | — | 课程资料 |
 | [旅游英语](旅游英语/) | — | 课程资料 |
+| [英美报刊选读](英美报刊选读/) | — | 课程笔记 |
+| [英语阅读与思辨](英语阅读与思辨/) | — | 课程笔记、作业 |
 | [ACM](acm/) | — | 代码 |
 | [Summer Project](SummerProject/) | — | 项目资料 |
 
@@ -92,7 +95,5 @@
 ---
 
 ## 说明
-
-课本、资料等大文件不上传，可以联系我或者自行寻找
 
 欢迎Fork和Star！
