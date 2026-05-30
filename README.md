@@ -6,9 +6,6 @@
 ![Java](https://img.shields.io/badge/Java-8-ED8B00?logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Standard-4479A1?logo=mysql&logoColor=white)
 
-
-上海大学计算机科学与技术专业课程资料整理，包含笔记、实验、试卷、课本等。
-
 如有缺漏，可以联系我~
 
 ---
@@ -90,15 +87,12 @@
 | **Python** | 数据库、数据分析与智能计算、科学进展、计算机组成原理 |
 | **Java** | 数据库、JAVA 程序设计 |
 | **SQL** | 数据库 |
-| **x86 Assembly** | 汇编语言 |
-| **PyTorch / Transformers** | 数据分析与智能计算 |
-| **Apache Flink** | 数据库 |
-| **CMake** | 编译原理 |
-| **Verilog** | 计算机组成原理 |
+
 
 ---
 
 ## 说明
 
-课本、资料等大文件不上传，请自行购买或借阅。
-欢迎 Fork 和 Star!!!
+课本、资料等大文件不上传，可以联系我或者自行寻找
+
+欢迎Fork和Star！
