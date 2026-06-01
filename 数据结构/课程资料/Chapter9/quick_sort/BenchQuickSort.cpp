@@ -5,6 +5,7 @@
 #include <iomanip>
 #include <stack>
 #include <utility>
+#include <vector>
 using namespace std;
 
 // ==================== 原始递归快速排序 ====================
@@ -26,6 +27,7 @@ void OriginalQuickSort(ElemType elem[], int low, int high)
 
 // ==================== 优化非递归快速排序 ====================
 template <class ElemType>
+// 3 及以下，直接排序。
 void SmallSort(ElemType elem[], int low, int high)
 {
 	int len = high - low + 1;
@@ -82,6 +84,7 @@ int Partition(ElemType elem[], int low, int high, bool &swapped)
 }
 
 template <class ElemType>
+// 用栈实现
 void OptimizedQuickSort(ElemType elem[], int low, int high)
 {
 	stack<pair<int, int> > stk;
@@ -105,11 +108,11 @@ void OptimizedQuickSort(ElemType elem[], int low, int high)
 
 		int shortLow, shortHigh, longLow, longHigh;
 		if (leftLen <= rightLen) {
-			shortLow = l;            shortHigh = pivotIndex - 1;
-			longLow  = pivotIndex + 1; longHigh = h;
+			shortLow = l;               shortHigh = pivotIndex - 1;
+			longLow  = pivotIndex + 1;  longHigh = h;
 		} else {
-			shortLow = pivotIndex + 1; shortHigh = h;
-			longLow  = l;            longHigh = pivotIndex - 1;
+			shortLow = pivotIndex + 1;  shortHigh = h;
+			longLow  = l;               longHigh = pivotIndex - 1;
 		}
 
 		if (longLow < longHigh)
@@ -124,31 +127,49 @@ void OptimizedQuickSort(ElemType elem[], int low, int high)
 	}
 }
 
-// ==================== 工具函数 ====================
-void CopyArray(int src[], int dst[], int n) {
-	memcpy(dst, src, n * sizeof(int));
-}
+// ==================== 计数排序 ====================
+// 关键字范围为 [u, w]
+void CountingSort(int elem[], int n, int u, int w)
+{
+	int range = w - u + 1;
+	vector<int> number(range, 0);
 
-void GenRandom(int a[], int n, int maxVal) {
-	for (int i = 0; i < n; i++) a[i] = rand() % maxVal;
-}
+	// number[i] 统计关键字等于 u+i 的元素个数
+	for (int i = 0; i < n; i++) {
+		number[elem[i] - u]++;
+	}
 
-void GenNearlySorted(int a[], int n, int swapCount) {
-	for (int i = 0; i < n; i++) a[i] = i;
-	for (int i = 0; i < swapCount; i++) {
-		int p1 = rand() % n, p2 = rand() % n;
-		int tmp = a[p1]; a[p1] = a[p2]; a[p2] = tmp;
+	// 按 number[] 重排
+	int k = 0;
+	for (int i = 0; i < range; i++) {
+		while (number[i] > 0) {
+			elem[k++] = u + i;
+			number[i]--;
+		}
 	}
 }
 
-void GenReversed(int a[], int n) {
-	for (int i = 0; i < n; i++) a[i] = n - i;
+// ==================== 工具函数 ====================
+void CopyArray(int src[], int dst[], int n) {
+	memcpy(dst, src, n * sizeof(int));
 }
 
 bool IsSorted(int a[], int n) {
 	for (int i = 1; i < n; i++)
 		if (a[i] < a[i - 1]) return false;
 	return true;
+}
+
+// 高重复测试集：数据集中在小范围内
+void GenHighDuplicate(int a[], int n, int u, int w) {
+	for (int i = 0; i < n; i++)
+		a[i] = u + rand() % (w - u + 1);
+}
+
+// 低重复测试集：数据范围明显大于 n，重复较少
+void GenLowDuplicate(int a[], int n, int u, int w) {
+	for (int i = 0; i < n; i++)
+		a[i] = u + rand() % (w - u + 1);
 }
 
 double BenchOriginal(int a[], int n) {
@@ -165,93 +186,93 @@ double BenchOptimized(int a[], int n) {
 	return (double)(end - start) / CLOCKS_PER_SEC * 1000.0;
 }
 
+double BenchCounting(int a[], int n, int u, int w) {
+	clock_t start = clock();
+	CountingSort(a, n, u, w);
+	clock_t end = clock();
+	return (double)(end - start) / CLOCKS_PER_SEC * 1000.0;
+}
+
 int main(void)
 {
 	srand((unsigned)time(NULL));
 
-	int sizes[] = {10000, 50000, 100000, 500000, 1000000};
-	int numSizes = sizeof(sizes) / sizeof(sizes[0]);
-	const char* types[] = {"随机数据", "近乎有序", "逆序数据"};
-	int numTypes = 3;
+	const int n = 100000;
+	int* base = new int[n];
+	int* a1   = new int[n];
+	int* a2   = new int[n];
+	int* a3   = new int[n];
 
-	cout << "======================================================================" << endl;
-	cout << "     快速排序算法对比：原始递归 vs 优化非递归（大数据量测试）" << endl;
-	cout << "======================================================================" << endl;
-	cout << "优化措施：三数取中 + 小区间直接排序 + 短子表优先" << endl;
-	cout << "======================================================================" << endl;
+	cout << "==============================================================" << endl;
+	cout << "       100000规模：快速排序 vs 优化快速排序 vs 计数排序" << endl;
+	cout << "==============================================================" << endl;
+	cout << setw(14) << "测试集"
+	     << setw(14) << "递归快排(ms)"
+	     << setw(16) << "优化快排(ms)"
+	     << setw(14) << "计数排序(ms)"
+	     << setw(9) << "递归OK"
+	     << setw(9) << "优化OK"
+	     << setw(9) << "计数OK" << endl;
+	cout << "--------------------------------------------------------------" << endl;
 
-	for (int t = 0; t < numTypes; t++) {
-		cout << endl;
-		cout << "【" << types[t] << "】" << endl;
-		cout << setw(12) << "数据量"
-		     << setw(14) << "递归(ms)"
-		     << setw(16) << "优化非递归(ms)"
-		     << setw(10) << "比值"
-		     << setw(8) << "递归OK"
-		     << setw(8) << "优化OK" << endl;
-		cout << "----------------------------------------------------------------------" << endl;
+	// ==================== 测试集1：高重复 ====================
+	// 范围 [0,99]，10000个元素，重复很多
+	int u1 = 0, w1 = 99;
+	GenHighDuplicate(base, n, u1, w1);
 
-		for (int s = 0; s < numSizes; s++) {
-			int n = sizes[s];
-			int* base = new int[n];
-			int* a1   = new int[n];
-			int* a2   = new int[n];
+	CopyArray(base, a1, n);
+	double t1 = BenchOriginal(a1, n);
+	bool ok1 = IsSorted(a1, n);
 
-			switch (t) {
-			case 0: GenRandom(base, n, n * 10); break;
-			case 1: GenNearlySorted(base, n, n / 100); break;
-			case 2: GenReversed(base, n); break;
-			}
+	CopyArray(base, a2, n);
+	double t2 = BenchOptimized(a2, n);
+	bool ok2 = IsSorted(a2, n);
 
-			// 优化版先测（递归可能在逆序大数组上栈溢出）
-			CopyArray(base, a2, n);
-			double t2 = BenchOptimized(a2, n);
-			bool ok2 = IsSorted(a2, n);
+	CopyArray(base, a3, n);
+	double t3 = BenchCounting(a3, n, u1, w1);
+	bool ok3 = IsSorted(a3, n);
 
-			CopyArray(base, a1, n);
-			double t1 = 0.0;
-			bool ok1 = false;
-			// 递归版在逆序大数组上可能栈溢出，用 signal 也不好截获，用 try-catch 也无法
-			// 对于 n>=500000 的逆序数据直接跳过递归版测试
-			if (t == 2 && n >= 500000) {
-				t1 = -1.0;  // 标记为溢出/未测试
-				ok1 = false;
-			} else {
-				t1 = BenchOriginal(a1, n);
-				ok1 = IsSorted(a1, n);
-			}
+	cout << setw(14) << "高重复"
+	     << setw(14) << fixed << setprecision(3) << t1
+	     << setw(16) << fixed << setprecision(3) << t2
+	     << setw(14) << fixed << setprecision(3) << t3
+	     << setw(9) << (ok1 ? "Yes" : "No")
+	     << setw(9) << (ok2 ? "Yes" : "No")
+	     << setw(9) << (ok3 ? "Yes" : "No") << endl;
 
-			double ratio = (t2 > 0.001 && t1 > 0) ? t1 / t2 : 0.0;
+	// ==================== 测试集2：低重复 ====================
+	// 范围 [0,19999]，10000个元素，重复很少
+	int u2 = 0, w2 = 19999;
+	GenLowDuplicate(base, n, u2, w2);
 
-			cout << setw(12) << n
-			     << setw(14) << fixed << setprecision(2);
-			if (t1 < 0) cout << "StackOverflow";
-			else         cout << t1;
+	CopyArray(base, a1, n);
+	t1 = BenchOriginal(a1, n);
+	ok1 = IsSorted(a1, n);
 
-			cout << setw(16) << fixed << setprecision(2) << t2
-			     << setw(10) << fixed << setprecision(2) << ratio;
+	CopyArray(base, a2, n);
+	t2 = BenchOptimized(a2, n);
+	ok2 = IsSorted(a2, n);
 
-			cout << setw(8);
-			if (t1 < 0) cout << "N/A";
-			else        cout << (ok1 ? "Yes" : "No");
+	CopyArray(base, a3, n);
+	t3 = BenchCounting(a3, n, u2, w2);
+	ok3 = IsSorted(a3, n);
 
-			cout << setw(8) << (ok2 ? "Yes" : "No") << endl;
+	cout << setw(14) << "低重复"
+	     << setw(14) << fixed << setprecision(3) << t1
+	     << setw(16) << fixed << setprecision(3) << t2
+	     << setw(14) << fixed << setprecision(3) << t3
+	     << setw(9) << (ok1 ? "Yes" : "No")
+	     << setw(9) << (ok2 ? "Yes" : "No")
+	     << setw(9) << (ok3 ? "Yes" : "No") << endl;
 
-			delete[] base;
-			delete[] a1;
-			delete[] a2;
-		}
-	}
+	cout << "==============================================================" << endl;
+	cout << "说明：计数排序适合整数且范围不大、重复较多的场景。" << endl;
+	cout << "==============================================================" << endl;
 
-	cout << endl;
-	cout << "======================================================================" << endl;
-	cout << "对比分析：" << endl;
-	cout << "  比值 = 递归时间 / 优化非递归时间 （>1 表示优化版更快）" << endl;
-	cout << "  优化点1：三数取中选枢轴 —— 避免固定选首元素的最坏情况" << endl;
-	cout << "  优化点2：小区间(<=3)直接排序 —— 减少递归/栈深度" << endl;
-	cout << "  优化点3：短子表优先 —— 控制栈深度，最优O(log n)" << endl;
-	cout << "  优化点4：无交换检测 —— 区间已有序时跳过，加速近乎有序数据" << endl;
-	cout << "======================================================================" << endl;
+	delete[] base;
+	delete[] a1;
+	delete[] a2;
+	delete[] a3;
 
 	return 0;
 }
