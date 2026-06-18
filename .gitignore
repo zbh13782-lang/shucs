@@ -33,3 +33,4 @@ Thumbs.db
 # Build
 build/
 cmake-build-*/
+.claude/

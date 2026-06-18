@@ -18,7 +18,7 @@ hermes.md
   chap_5_1polya计数定理.pdf
   chap_5_2.pdf
   chap_6鸽舍原理.pdf
-  lv-八种球盒问题.docx
+  八种球盒问题.docx
   点面楞的置换.pdf
   经典考题1.png
   经典考题2.png
