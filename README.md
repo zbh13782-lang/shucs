@@ -93,4 +93,6 @@
 
 ## 说明
 
+语雀笔记：https://www.yuque.com/g/u62928866/oim6ad/collaborator/join?token=B84NRnorpp73w6FK&source=book_collaborator# 《shucs》
+
 欢迎Fork和Star！
