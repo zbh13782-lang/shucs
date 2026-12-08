@@ -2,6 +2,8 @@
 /计算机组成原理/机组一/chp5 中央处理器-final.pptx
 /计算机组成原理/机组一/chp5 中央处理器-final.pdf
 /软件工程/课本/软件工程导论 第6版.pdf
+/软件工程/软件工程导论 第6版.pdf
+/操作系统/课程笔记/计算机操作系统（第4版）汤小丹、汤子瀛（超清完整版）_wrapper.pdf
 
 # Python virtual environments
 *.venv/
@@ -34,3 +36,9 @@ Thumbs.db
 build/
 cmake-build-*/
 .claude/
+*.[dD][oO][cC][xX]
+*.[dD][oO][cC]
+*.[pP][pP][tT][xX]
+*.[pP][pP][tT]
+.report_revision_*/
+/汇编语言/汇编实验/.codex-presentation/

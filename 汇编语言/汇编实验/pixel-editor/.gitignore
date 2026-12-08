@@ -1,0 +1,9 @@
+build/
+dist/
+DOSBox-X/
+tools/masm/
+data/*
+!data/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
