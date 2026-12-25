@@ -1,0 +1,32 @@
+Capturing on 'Loopback: lo0'
+File: telnet.pcapng
+Serving HTTP on 127.0.0.1 port 18083 (http://127.0.0.1:18083/) ...
+Trying 127.0.0.1...
+Connected to 127.0.0.1.
+Escape character is '^]'.
+127.0.0.1 - - [18/Dec/2026 18:35:54] "GET /lab3.txt HTTP/1.0" 200 -
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.12.16
+Date: Fri, 18 Dec 2026 10:35:54 GMT
+Content-type: text/plain
+Content-Length: 14
+Last-Modified: Fri, 18 Dec 2026 10:35:53 GMT
+
+network lab 3
+Connection closed by foreign host.
+Packets: 14 Packets captured: 14
+Packets received/dropped on interface 'Loopback: lo0': 14/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)
+    1   0.000000    127.0.0.1 → 127.0.0.1    TCP 68 63921 → 18083 [SYN] Seq=0 Win=65535 Len=0 MSS=16344 WS=64 TSval=21581052 TSecr=0 SACK_PERM
+    2   0.000048    127.0.0.1 → 127.0.0.1    TCP 68 18083 → 63921 [SYN, ACK] Seq=0 Ack=1 Win=65535 Len=0 MSS=16344 WS=64 TSval=3558638518 TSecr=21581052 SACK_PERM
+    3   0.000057    127.0.0.1 → 127.0.0.1    TCP 56 63921 → 18083 [ACK] Seq=1 Ack=1 Win=408320 Len=0 TSval=21581052 TSecr=3558638518
+    4   0.000066    127.0.0.1 → 127.0.0.1    TCP 56 [TCP Window Update] 18083 → 63921 [ACK] Seq=1 Ack=1 Win=408320 Len=0 TSval=3558638518 TSecr=21581052
+    5   0.000167    127.0.0.1 → 127.0.0.1    HTTP 82 GET /lab3.txt HTTP/1.0 
+    6   0.000177    127.0.0.1 → 127.0.0.1    TCP 56 18083 → 63921 [ACK] Seq=1 Ack=27 Win=408320 Len=0 TSval=3558638518 TSecr=21581052
+    7   0.003120    127.0.0.1 → 127.0.0.1    TCP 243 HTTP/1.0 200 OK 
+    8   0.003138    127.0.0.1 → 127.0.0.1    TCP 56 63921 → 18083 [ACK] Seq=27 Ack=188 Win=408192 Len=0 TSval=21581055 TSecr=3558638521
+    9   0.003158    127.0.0.1 → 127.0.0.1    HTTP 70 HTTP/1.0 200 OK  (text/plain)
+   10   0.003167    127.0.0.1 → 127.0.0.1    TCP 56 63921 → 18083 [ACK] Seq=27 Ack=202 Win=408192 Len=0 TSval=21581055 TSecr=3558638521
+   11   0.003193    127.0.0.1 → 127.0.0.1    TCP 56 18083 → 63921 [FIN, ACK] Seq=202 Ack=27 Win=408320 Len=0 TSval=3558638521 TSecr=21581055
+   12   0.003207    127.0.0.1 → 127.0.0.1    TCP 56 63921 → 18083 [ACK] Seq=27 Ack=203 Win=408192 Len=0 TSval=21581055 TSecr=3558638521
+   13   0.003223    127.0.0.1 → 127.0.0.1    TCP 56 63921 → 18083 [FIN, ACK] Seq=27 Ack=203 Win=408192 Len=0 TSval=21581055 TSecr=3558638521
+   14   0.003242    127.0.0.1 → 127.0.0.1    TCP 56 18083 → 63921 [ACK] Seq=203 Ack=28 Win=408320 Len=0 TSval=3558638521 TSecr=21581055

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>请求页式存储管理 · 实验三</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f8;color:#192d45;
+font:15px/1.55 system-ui,sans-serif}
+main{max-width:1130px;margin:26px auto;padding:0 20px}
+h1{font-size:26px;margin:0 0 16px}small{font-size:14px;color:#536880}
+section{background:white;padding:20px;border:1px solid #dce4ef;
+border-radius:14px;margin:14px 0;overflow:auto}
+.flex{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.grow{flex:1;min-width:145px}
+button,input{border:1px solid #c9d4df;border-radius:7px;
+background:white;color:inherit;padding:8px 12px;font:inherit}
+input{width:100%;accent-color:#1469af}
+button{cursor:pointer;font-weight:550}
+button:hover{background:#eaf4fc}button:disabled{opacity:.45}
+.blue{background:#155d9c;color:white}.blue:hover{background:#164a77}
+#k{width:95px}#error,.miss{color:#b0441c}.hit{color:#077357}
+#strip{display:flex;gap:6px;overflow:auto;padding:8px 0 12px}
+#strip button{padding:4px 9px;font:15px monospace}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+td,th{text-align:left;padding:12px 8px;border-bottom:1px solid #e5eaf0}
+th{font-weight:500;color:#536880}td{font-variant-numeric:tabular-nums}
+td:first-child{font-weight:bold}td:nth-child(2){font-family:monospace}
+.track{width:100px;display:inline-block;background:#e9eef4;
+margin-right:10px;border-radius:5px;overflow:hidden}
+.track i{display:block;background:#258475;height:10px}
+#note{color:#155d9c;font-weight:bold}#status{margin-left:auto}
+[hidden]{display:none}
+</style>
+<main>
+<h1>请求页式存储管理　<small>实验三 / 页面置换</small></h1>
+<section>
+<div class="flex">
+<label class="grow">页面访问序列
+<input id="seq" value="7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1"></label>
+<label>页框数<br><input id="k" type="number" min="1" max="64" value="3"></label>
+<button id="go" class="blue">开始模拟</button>
+</div>
+<p><small>用空格或逗号分隔，默认读。2W 表示写入页 2。最多 2000 次访问、64 个页框。</small></p>
+<div class="flex">
+<button id="sample">指导书示例</button><button id="anomaly">Belady 异常</button>
+<button id="mixed">读写混合</button><span id="error" role="alert"></span>
+</div>
+</section>
+<section id="panel" hidden>
+<div class="flex"><b id="note"></b><span id="status"></span></div>
+<div id="strip"></div>
+<div class="flex">
+<button id="prev">上一步</button><button id="play" class="blue">播放</button>
+<button id="next">下一步</button>
+<input class="grow" id="step" aria-label="访问步号" type="range" min="1">
+<button id="last">末步</button>
+</div>
+<table>
+<thead><tr><th>算法</th><th>内存状态</th><th>结果</th><th>淘汰页</th>
+<th>缺页次数</th><th>写回</th><th>累计缺页率</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p><small>› 下一轮扫描起点　　页号:访问位修改位　　页号@最近访问步号</small></p>
+<small>LRU 按从旧到新排列。LRU-TS 使用时间戳，Clock+ 优先淘汰未访问的干净页。</small>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const step = $('step'), seq = $('seq'), k = $('k');
+const sample = seq.value;
+let data, pages, timer, version = 0;
+function pause(){
+  clearInterval(timer);
+  timer = null;
+  $('play').textContent = '播放';
+}
+function draw(n){
+  step.value = n;
+  $('prev').disabled = n === 1;
+  $('next').disabled = n === pages.length;
+  $('note').textContent = '第 '+n+' 步 · 访问 '+pages[n-1];
+  $('status').textContent = k.value+' 个页框　'+n+' / '+pages.length;
+  const buttons = $('strip').children;
+  for(const b of buttons) b.className = '';
+  buttons[n-1].className = 'blue';
+  buttons[n-1].scrollIntoView({block:'nearest',inline:'nearest'});
+  $('rows').replaceChildren();
+  for(const [name, trace] of data){
+    const row = $('rows').insertRow();
+    const [, , , state, out, mem, faults, backs] = trace[n-1];
+    for(const x of [name, mem.replace('>','›'), state, out, faults, backs])
+      row.insertCell().textContent = x;
+    row.cells[2].className = state === '缺页' ? 'miss' : 'hit';
+    const r = (100 * faults / n).toFixed(2);
+    const cell = row.insertCell();
+    cell.innerHTML = '<span class="track"><i></i></span>'+r+'%';
+    cell.querySelector('i').style.width = r+'%';
+  }
+  if(n === pages.length) pause();
+}
+function jump(n){pause();draw(n)}
+function toggle(){
+  if(timer) return pause();
+  if(+step.value === pages.length) draw(1);
+  if(pages.length === 1) return;
+  $('play').textContent = '暂停';
+  timer = setInterval(()=>draw(+step.value + 1), 700);
+}
+function reset(){
+  pause();
+  version++;
+  $('error').textContent = '';
+  $('panel').hidden = true;
+}
+async function start(animate){
+  reset();
+  const tag = version;
+  pages = seq.value.split(/[\s,，]+/).filter(Boolean);
+  if(!pages.length || pages.length > 2000 ||
+     pages.some(x=>!/^\d+[rw]?$/i.test(x) || x.length > 11))
+    return $('error').textContent = '请填写 1 至 2000 个有效页号。';
+  if(!/^\d{1,3}$/.test(k.value) || +k.value < 1 || +k.value > 64)
+    return $('error').textContent = '页框数应为 1 至 64 的整数。';
+  try{
+    const res = await fetch('/run',{method:'POST',
+      body:pages.join(' ')+' '+k.value});
+    const text = await res.text();
+    if(tag !== version) return;
+    if(!res.ok) throw Error('请检查页号范围（0 至 2147483647）。');
+    data = new Map();
+    for(const line of text.trim().split('\n')){
+      const fields = line.split('\t');
+      if(!data.has(fields[0])) data.set(fields[0],[]);
+      data.get(fields[0]).push(fields);
+    }
+    step.max = pages.length;
+    $('strip').replaceChildren();
+    pages.forEach((x,i)=>{
+      const b = document.createElement('button');
+      b.textContent = x;
+      b.onclick = ()=>jump(i+1);
+      $('strip').append(b);
+    });
+    $('panel').hidden = false;
+    draw(animate ? 1 : pages.length);
+    if(animate) toggle();
+  }catch(e){
+    if(tag === version) $('error').textContent = e.message;
+  }
+}
+function preset(s){seq.value=s;k.value=3;start(false)}
+$('sample').onclick = ()=>preset(sample);
+$('anomaly').onclick = ()=>preset('1 2 3 4 1 2 5 1 2 3 4 5');
+$('mixed').onclick = ()=>preset('1W 2 3 4 1 2 5 1');
+$('go').onclick = ()=>start(true);
+$('prev').onclick = ()=>jump(+step.value-1);
+$('next').onclick = ()=>jump(+step.value+1);
+$('play').onclick = toggle;
+$('last').onclick = ()=>jump(pages.length);
+seq.oninput = k.oninput = reset;
+step.oninput = ()=>jump(+step.value);
+start(false);
+</script>
+</html>

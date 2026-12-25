@@ -1,0 +1,4 @@
+interface:
+  display_name: "计算机网络实验全流程"
+  short_description: "从指导书预习、真实实验到原模板填写，保留格式并核对截图与分页"
+  default_prompt: "使用 $network-lab-workflow 开始指定的网络实验：核对对应指导书和模板，逐字整理预习题，先做实验记录真实问题，再在原表格中填写报告并逐页检查。"

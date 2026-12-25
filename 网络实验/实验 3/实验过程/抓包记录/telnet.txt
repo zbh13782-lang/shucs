@@ -1,0 +1,1584 @@
+Frame 1: Packet, 68 bytes on wire (544 bits), 68 bytes captured (544 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.973727000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.973727000 UTC
+    Epoch Arrival Time: 1797590154.973727000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time since reference or first frame: 0.000000000 seconds]
+    Frame Number: 1
+    Frame Length: 68 bytes (544 bits)
+    Capture Length: 68 bytes (544 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 64
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 0, Len: 0
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 1]
+    [Conversation completeness: Incomplete (0)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .0.. = ACK: Absent
+        .... ..0. = SYN-ACK: Absent
+        .... ...0 = SYN: Absent
+        [Completeness Flags: [ Null ]]
+    [TCP Segment Len: 0]
+    Sequence Number: 0    (relative sequence number)
+    Sequence Number (raw): 1953727381
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 0
+    Acknowledgment number (raw): 0
+    1011 .... = Header Length: 44 bytes (11)
+    Flags: 0x002 (SYN)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...0 .... = Acknowledgment: Not set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..1. = Syn: Set
+            [Expert Info (Chat/Sequence): Connection establish request (SYN): server port 18083]
+                [Connection establish request (SYN): server port 18083]
+                [Severity level: Chat]
+                [Group: Sequence]
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ··········S·]
+    Window: 65535
+    [Calculated window size: 65535]
+    Checksum: 0xfe34 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (24 bytes), Maximum segment size, No-Operation (NOP), Window scale, No-Operation (NOP), No-Operation (NOP), Timestamps, SACK permitted, End of Option List (EOL), End of Option List (EOL)
+        TCP Option - Maximum segment size: 16344 bytes
+            Kind: Maximum Segment Size (2)
+            Length: 4
+            MSS Value: 16344
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Window scale: 6 (multiply by 64)
+            Kind: Window Scale (3)
+            Length: 3
+            Shift count: 6
+            [Multiplier: 64]
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581052, TSecr 0
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581052
+            Timestamp echo reply: 0
+        TCP Option - SACK permitted
+            Kind: SACK Permitted (4)
+            Length: 2
+        TCP Option - End of Option List (EOL)
+            Kind: End of Option List (0)
+        TCP Option - End of Option List (EOL)
+            Kind: End of Option List (0)
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.000000000 seconds]
+        [Time since previous frame in this TCP stream: 0.000000000 seconds]
+    [Client Contiguous Streams: 0]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 40 00 00 40 00 40 06 00 00   ....E..@..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 95   ..........F.ts..
+0020  00 00 00 00 b0 02 ff ff fe 34 00 00 02 04 3f d8   .........4....?.
+0030  01 03 03 06 01 01 08 0a 01 49 4c fc 00 00 00 00   .........IL.....
+0040  04 02 00 00                                       ....
+
+Frame 2: Packet, 68 bytes on wire (544 bits), 68 bytes captured (544 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.973775000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.973775000 UTC
+    Epoch Arrival Time: 1797590154.973775000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 48.000 microseconds]
+    [Time delta from previous displayed frame: 48.000 microseconds]
+    [Time since reference or first frame: 48.000 microseconds]
+    Frame Number: 2
+    Frame Length: 68 bytes (544 bits)
+    Capture Length: 68 bytes (544 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 64
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 0, Ack: 1, Len: 0
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 2]
+    [Conversation completeness: Incomplete, SYN_SENT (1)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .0.. = ACK: Absent
+        .... ..0. = SYN-ACK: Absent
+        .... ...1 = SYN: Present
+        [Completeness Flags: ·····S]
+    [TCP Segment Len: 0]
+    Sequence Number: 0    (relative sequence number)
+    Sequence Number (raw): 3328257480
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 1953727382
+    1011 .... = Header Length: 44 bytes (11)
+    Flags: 0x012 (SYN, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..1. = Syn: Set
+            [Expert Info (Chat/Sequence): Connection establish acknowledge (SYN+ACK): server port 18083]
+                [Connection establish acknowledge (SYN+ACK): server port 18083]
+                [Severity level: Chat]
+                [Group: Sequence]
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A··S·]
+    Window: 65535
+    [Calculated window size: 65535]
+    Checksum: 0xfe34 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (24 bytes), Maximum segment size, No-Operation (NOP), Window scale, No-Operation (NOP), No-Operation (NOP), Timestamps, SACK permitted, End of Option List (EOL), End of Option List (EOL)
+        TCP Option - Maximum segment size: 16344 bytes
+            Kind: Maximum Segment Size (2)
+            Length: 4
+            MSS Value: 16344
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Window scale: 6 (multiply by 64)
+            Kind: Window Scale (3)
+            Length: 3
+            Shift count: 6
+            [Multiplier: 64]
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638518, TSecr 21581052
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638518
+            Timestamp echo reply: 21581052
+        TCP Option - SACK permitted
+            Kind: SACK Permitted (4)
+            Length: 2
+        TCP Option - End of Option List (EOL)
+            Kind: End of Option List (0)
+        TCP Option - End of Option List (EOL)
+            Kind: End of Option List (0)
+    [Timestamps]
+        [Time since first frame in this TCP stream: 48.000 microseconds]
+        [Time since previous frame in this TCP stream: 48.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 1]
+        [The RTT to ACK the segment was: 48.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 40 00 00 40 00 40 06 00 00   ....E..@..@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2d c8   ........F....a-.
+0020  74 73 83 96 b0 12 ff ff fe 34 00 00 02 04 3f d8   ts.......4....?.
+0030  01 03 03 06 01 01 08 0a d4 1c 83 b6 01 49 4c fc   .............IL.
+0040  04 02 00 00                                       ....
+
+Frame 3: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.973784000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.973784000 UTC
+    Epoch Arrival Time: 1797590154.973784000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 9.000 microseconds]
+    [Time delta from previous displayed frame: 9.000 microseconds]
+    [Time since reference or first frame: 57.000 microseconds]
+    Frame Number: 3
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 1, Ack: 1, Len: 0
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 3]
+    [Conversation completeness: Incomplete, CLIENT_ESTABLISHED (3)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .0.. = ACK: Absent
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ····SS]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 1953727382
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3328257481
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581052, TSecr 3558638518
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581052
+            Timestamp echo reply: 3558638518
+    [Timestamps]
+        [Time since first frame in this TCP stream: 57.000 microseconds]
+        [Time since previous frame in this TCP stream: 9.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 2]
+        [The RTT to ACK the segment was: 9.000 microseconds]
+        [iRTT: 57.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 96   ..........F.ts..
+0020  c6 61 2d c9 80 10 18 ec fe 28 00 00 01 01 08 0a   .a-......(......
+0030  01 49 4c fc d4 1c 83 b6                           .IL.....
+
+Frame 4: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.973793000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.973793000 UTC
+    Epoch Arrival Time: 1797590154.973793000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 9.000 microseconds]
+    [Time delta from previous displayed frame: 9.000 microseconds]
+    [Time since reference or first frame: 66.000 microseconds]
+    Frame Number: 4
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 1, Ack: 1, Len: 0
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 4]
+    [Conversation completeness: Incomplete, ESTABLISHED (7)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ···ASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3328257481
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 1953727382
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638518, TSecr 21581052
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638518
+            Timestamp echo reply: 21581052
+    [Timestamps]
+        [Time since first frame in this TCP stream: 66.000 microseconds]
+        [Time since previous frame in this TCP stream: 9.000 microseconds]
+    [SEQ/ACK analysis]
+        [iRTT: 57.000 microseconds]
+        [TCP Analysis Flags]
+            [Expert Info (Chat/Sequence): TCP window update]
+                [TCP window update]
+                [Severity level: Chat]
+                [Group: Sequence]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2d c9   ........F....a-.
+0020  74 73 83 96 80 10 18 ec fe 28 00 00 01 01 08 0a   ts.......(......
+0030  d4 1c 83 b6 01 49 4c fc                           .....IL.
+
+Frame 5: Packet, 82 bytes on wire (656 bits), 82 bytes captured (656 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.973894000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.973894000 UTC
+    Epoch Arrival Time: 1797590154.973894000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 101.000 microseconds]
+    [Time delta from previous displayed frame: 101.000 microseconds]
+    [Time since reference or first frame: 167.000 microseconds]
+    Frame Number: 5
+    Frame Length: 82 bytes (656 bits)
+    Capture Length: 82 bytes (656 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp:http]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 78
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 1, Ack: 1, Len: 26
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 5]
+    [Conversation completeness: Incomplete, ESTABLISHED (7)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ···ASS]
+    [TCP Segment Len: 26]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 1953727382
+    [Next Sequence Number: 27    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3328257481
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 1... = Push: Set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······AP···]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe42 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581052, TSecr 3558638518
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581052
+            Timestamp echo reply: 3558638518
+    [Timestamps]
+        [Time since first frame in this TCP stream: 167.000 microseconds]
+        [Time since previous frame in this TCP stream: 101.000 microseconds]
+    [SEQ/ACK analysis]
+        [iRTT: 57.000 microseconds]
+        [Bytes in flight: 26]
+        [Bytes sent since last PSH flag: 26]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+    TCP payload (26 bytes)
+Hypertext Transfer Protocol
+    GET /lab3.txt HTTP/1.0\r\n
+        Request Method: GET
+        Request URI: /lab3.txt
+        Request Version: HTTP/1.0
+    \r\n
+
+0000  02 00 00 00 45 00 00 4e 00 00 40 00 40 06 00 00   ....E..N..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 96   ..........F.ts..
+0020  c6 61 2d c9 80 18 18 ec fe 42 00 00 01 01 08 0a   .a-......B......
+0030  01 49 4c fc d4 1c 83 b6 47 45 54 20 2f 6c 61 62   .IL.....GET /lab
+0040  33 2e 74 78 74 20 48 54 54 50 2f 31 2e 30 0d 0a   3.txt HTTP/1.0..
+0050  0d 0a                                             ..
+
+Frame 6: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.973904000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.973904000 UTC
+    Epoch Arrival Time: 1797590154.973904000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 10.000 microseconds]
+    [Time delta from previous displayed frame: 10.000 microseconds]
+    [Time since reference or first frame: 177.000 microseconds]
+    Frame Number: 6
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 1, Ack: 27, Len: 0
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 6]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3328257481
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 27    (relative ack number)
+    Acknowledgment number (raw): 1953727408
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638518, TSecr 21581052
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638518
+            Timestamp echo reply: 21581052
+    [Timestamps]
+        [Time since first frame in this TCP stream: 177.000 microseconds]
+        [Time since previous frame in this TCP stream: 10.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 5]
+        [The RTT to ACK the segment was: 10.000 microseconds]
+        [iRTT: 57.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2d c9   ........F....a-.
+0020  74 73 83 b0 80 10 18 ec fe 28 00 00 01 01 08 0a   ts.......(......
+0030  d4 1c 83 b6 01 49 4c fc                           .....IL.
+
+Frame 7: Packet, 243 bytes on wire (1944 bits), 243 bytes captured (1944 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976847000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976847000 UTC
+    Epoch Arrival Time: 1797590154.976847000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 2.943000 milliseconds]
+    [Time delta from previous displayed frame: 2.943000 milliseconds]
+    [Time since reference or first frame: 3.120000 milliseconds]
+    Frame Number: 7
+    Frame Length: 243 bytes (1944 bits)
+    Capture Length: 243 bytes (1944 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 239
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 1, Ack: 27, Len: 187
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 7]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 187]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3328257481
+    [Next Sequence Number: 188    (relative sequence number)]
+    Acknowledgment Number: 27    (relative ack number)
+    Acknowledgment number (raw): 1953727408
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 1... = Push: Set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······AP···]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfee3 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638521, TSecr 21581052
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638521
+            Timestamp echo reply: 21581052
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.120000 milliseconds]
+        [Time since previous frame in this TCP stream: 2.943000 milliseconds]
+    [SEQ/ACK analysis]
+        [iRTT: 57.000 microseconds]
+        [Bytes in flight: 187]
+        [Bytes sent since last PSH flag: 187]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+    TCP payload (187 bytes)
+    TCP segment data (187 bytes)
+
+0000  02 00 00 00 45 00 00 ef 00 00 40 00 40 06 00 00   ....E.....@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2d c9   ........F....a-.
+0020  74 73 83 b0 80 18 18 ec fe e3 00 00 01 01 08 0a   ts..............
+0030  d4 1c 83 b9 01 49 4c fc 48 54 54 50 2f 31 2e 30   .....IL.HTTP/1.0
+0040  20 32 30 30 20 4f 4b 0d 0a 53 65 72 76 65 72 3a    200 OK..Server:
+0050  20 53 69 6d 70 6c 65 48 54 54 50 2f 30 2e 36 20    SimpleHTTP/0.6 
+0060  50 79 74 68 6f 6e 2f 33 2e 31 32 2e 31 36 0d 0a   Python/3.12.16..
+0070  44 61 74 65 3a 20 46 72 69 2c 20 31 38 20 44 65   Date: Fri, 18 De
+0080  63 20 32 30 32 36 20 31 30 3a 33 35 3a 35 34 20   c 2026 10:35:54 
+0090  47 4d 54 0d 0a 43 6f 6e 74 65 6e 74 2d 74 79 70   GMT..Content-typ
+00a0  65 3a 20 74 65 78 74 2f 70 6c 61 69 6e 0d 0a 43   e: text/plain..C
+00b0  6f 6e 74 65 6e 74 2d 4c 65 6e 67 74 68 3a 20 31   ontent-Length: 1
+00c0  34 0d 0a 4c 61 73 74 2d 4d 6f 64 69 66 69 65 64   4..Last-Modified
+00d0  3a 20 46 72 69 2c 20 31 38 20 44 65 63 20 32 30   : Fri, 18 Dec 20
+00e0  32 36 20 31 30 3a 33 35 3a 35 33 20 47 4d 54 0d   26 10:35:53 GMT.
+00f0  0a 0d 0a                                          ...
+
+Frame 8: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976865000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976865000 UTC
+    Epoch Arrival Time: 1797590154.976865000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 18.000 microseconds]
+    [Time delta from previous displayed frame: 18.000 microseconds]
+    [Time since reference or first frame: 3.138000 milliseconds]
+    Frame Number: 8
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 27, Ack: 188, Len: 0
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 8]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 27    (relative sequence number)
+    Sequence Number (raw): 1953727408
+    [Next Sequence Number: 27    (relative sequence number)]
+    Acknowledgment Number: 188    (relative ack number)
+    Acknowledgment number (raw): 3328257668
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6378
+    [Calculated window size: 408192]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581055, TSecr 3558638521
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581055
+            Timestamp echo reply: 3558638521
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.138000 milliseconds]
+        [Time since previous frame in this TCP stream: 18.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 7]
+        [The RTT to ACK the segment was: 18.000 microseconds]
+        [iRTT: 57.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 b0   ..........F.ts..
+0020  c6 61 2e 84 80 10 18 ea fe 28 00 00 01 01 08 0a   .a.......(......
+0030  01 49 4c ff d4 1c 83 b9                           .IL.....
+
+Frame 9: Packet, 70 bytes on wire (560 bits), 70 bytes captured (560 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976885000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976885000 UTC
+    Epoch Arrival Time: 1797590154.976885000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 20.000 microseconds]
+    [Time delta from previous displayed frame: 20.000 microseconds]
+    [Time since reference or first frame: 3.158000 milliseconds]
+    Frame Number: 9
+    Frame Length: 70 bytes (560 bits)
+    Capture Length: 70 bytes (560 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp:http:data-text-lines]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 66
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 188, Ack: 27, Len: 14
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 9]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 14]
+    Sequence Number: 188    (relative sequence number)
+    Sequence Number (raw): 3328257668
+    [Next Sequence Number: 202    (relative sequence number)]
+    Acknowledgment Number: 27    (relative ack number)
+    Acknowledgment number (raw): 1953727408
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 1... = Push: Set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······AP···]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe36 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638521, TSecr 21581055
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638521
+            Timestamp echo reply: 21581055
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.158000 milliseconds]
+        [Time since previous frame in this TCP stream: 20.000 microseconds]
+    [SEQ/ACK analysis]
+        [iRTT: 57.000 microseconds]
+        [Bytes in flight: 14]
+        [Bytes sent since last PSH flag: 14]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+    TCP payload (14 bytes)
+    TCP segment data (14 bytes)
+[2 Reassembled TCP Segments (201 bytes): #7(187), #9(14)]
+    [Frame: 7, payload: 0-186 (187 bytes)]
+    [Frame: 9, payload: 187-200 (14 bytes)]
+    [Segment count: 2]
+    [Reassembled TCP length: 201]
+    [Reassembled TCP Data […]: 485454502f312e3020323030204f4b0d0a5365727665723a2053696d706c65485454502f302e3620507974686f6e2f332e31322e31360d0a446174653a204672692c2031382044656320323032362031303a33353a353420474d540d0a436f6e74656e742d747970653]
+Hypertext Transfer Protocol
+    HTTP/1.0 200 OK\r\n
+        Response Version: HTTP/1.0
+        Status Code: 200
+        [Status Code Description: OK]
+        Response Phrase: OK
+    Server: SimpleHTTP/0.6 Python/3.12.16\r\n
+    Date: Fri, 18 Dec 2026 10:35:54 GMT\r\n
+    Content-type: text/plain\r\n
+    Content-Length: 14\r\n
+        [Content length: 14]
+    Last-Modified: Fri, 18 Dec 2026 10:35:53 GMT\r\n
+    \r\n
+    [Request in frame: 5]
+    [Time since request: 2.991000 milliseconds]
+    [Request URI: /lab3.txt]
+    File Data: 14 bytes
+Line-based text data: text/plain (1 lines)
+    network lab 3\n
+
+Packet (70 bytes):
+0000  02 00 00 00 45 00 00 42 00 00 40 00 40 06 00 00   ....E..B..@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2e 84   ........F....a..
+0020  74 73 83 b0 80 18 18 ec fe 36 00 00 01 01 08 0a   ts.......6......
+0030  d4 1c 83 b9 01 49 4c ff 6e 65 74 77 6f 72 6b 20   .....IL.network 
+0040  6c 61 62 20 33 0a                                 lab 3.
+Reassembled TCP (201 bytes):
+0000  48 54 54 50 2f 31 2e 30 20 32 30 30 20 4f 4b 0d   HTTP/1.0 200 OK.
+0010  0a 53 65 72 76 65 72 3a 20 53 69 6d 70 6c 65 48   .Server: SimpleH
+0020  54 54 50 2f 30 2e 36 20 50 79 74 68 6f 6e 2f 33   TTP/0.6 Python/3
+0030  2e 31 32 2e 31 36 0d 0a 44 61 74 65 3a 20 46 72   .12.16..Date: Fr
+0040  69 2c 20 31 38 20 44 65 63 20 32 30 32 36 20 31   i, 18 Dec 2026 1
+0050  30 3a 33 35 3a 35 34 20 47 4d 54 0d 0a 43 6f 6e   0:35:54 GMT..Con
+0060  74 65 6e 74 2d 74 79 70 65 3a 20 74 65 78 74 2f   tent-type: text/
+0070  70 6c 61 69 6e 0d 0a 43 6f 6e 74 65 6e 74 2d 4c   plain..Content-L
+0080  65 6e 67 74 68 3a 20 31 34 0d 0a 4c 61 73 74 2d   ength: 14..Last-
+0090  4d 6f 64 69 66 69 65 64 3a 20 46 72 69 2c 20 31   Modified: Fri, 1
+00a0  38 20 44 65 63 20 32 30 32 36 20 31 30 3a 33 35   8 Dec 2026 10:35
+00b0  3a 35 33 20 47 4d 54 0d 0a 0d 0a 6e 65 74 77 6f   :53 GMT....netwo
+00c0  72 6b 20 6c 61 62 20 33 0a                        rk lab 3.
+
+Frame 10: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976894000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976894000 UTC
+    Epoch Arrival Time: 1797590154.976894000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 9.000 microseconds]
+    [Time delta from previous displayed frame: 9.000 microseconds]
+    [Time since reference or first frame: 3.167000 milliseconds]
+    Frame Number: 10
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 27, Ack: 202, Len: 0
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 10]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 27    (relative sequence number)
+    Sequence Number (raw): 1953727408
+    [Next Sequence Number: 27    (relative sequence number)]
+    Acknowledgment Number: 202    (relative ack number)
+    Acknowledgment number (raw): 3328257682
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6378
+    [Calculated window size: 408192]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581055, TSecr 3558638521
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581055
+            Timestamp echo reply: 3558638521
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.167000 milliseconds]
+        [Time since previous frame in this TCP stream: 9.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 9]
+        [The RTT to ACK the segment was: 9.000 microseconds]
+        [iRTT: 57.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 b0   ..........F.ts..
+0020  c6 61 2e 92 80 10 18 ea fe 28 00 00 01 01 08 0a   .a.......(......
+0030  01 49 4c ff d4 1c 83 b9                           .IL.....
+
+Frame 11: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976920000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976920000 UTC
+    Epoch Arrival Time: 1797590154.976920000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 26.000 microseconds]
+    [Time delta from previous displayed frame: 26.000 microseconds]
+    [Time since reference or first frame: 3.193000 milliseconds]
+    Frame Number: 11
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 202, Ack: 27, Len: 0
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 11]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 202    (relative sequence number)
+    Sequence Number (raw): 3328257682
+    [Next Sequence Number: 203    (relative sequence number)]
+    Acknowledgment Number: 27    (relative ack number)
+    Acknowledgment number (raw): 1953727408
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x011 (FIN, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...1 = Fin: Set
+            [Expert Info (Chat/Sequence): Connection finish (FIN)]
+                [Connection finish (FIN)]
+                [Severity level: Chat]
+                [Group: Sequence]
+        [TCP Flags: ·······A···F]
+            [Expert Info (Note/Sequence): This frame initiates the connection closing]
+                [This frame initiates the connection closing]
+                [Severity level: Note]
+                [Group: Sequence]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638521, TSecr 21581055
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638521
+            Timestamp echo reply: 21581055
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.193000 milliseconds]
+        [Time since previous frame in this TCP stream: 26.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2e 92   ........F....a..
+0020  74 73 83 b0 80 11 18 ec fe 28 00 00 01 01 08 0a   ts.......(......
+0030  d4 1c 83 b9 01 49 4c ff                           .....IL.
+
+Frame 12: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976934000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976934000 UTC
+    Epoch Arrival Time: 1797590154.976934000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 14.000 microseconds]
+    [Time delta from previous displayed frame: 14.000 microseconds]
+    [Time since reference or first frame: 3.207000 milliseconds]
+    Frame Number: 12
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 27, Ack: 203, Len: 0
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 12]
+    [Conversation completeness: Complete, WITH_DATA (31)]
+        ..0. .... = RST: Absent
+        ...1 .... = FIN: Present
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ·FDASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 27    (relative sequence number)
+    Sequence Number (raw): 1953727408
+    [Next Sequence Number: 27    (relative sequence number)]
+    Acknowledgment Number: 203    (relative ack number)
+    Acknowledgment number (raw): 3328257683
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6378
+    [Calculated window size: 408192]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581055, TSecr 3558638521
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581055
+            Timestamp echo reply: 3558638521
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.207000 milliseconds]
+        [Time since previous frame in this TCP stream: 14.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 11]
+        [The RTT to ACK the segment was: 14.000 microseconds]
+        [iRTT: 57.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 b0   ..........F.ts..
+0020  c6 61 2e 93 80 10 18 ea fe 28 00 00 01 01 08 0a   .a.......(......
+0030  01 49 4c ff d4 1c 83 b9                           .IL.....
+
+Frame 13: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976950000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976950000 UTC
+    Epoch Arrival Time: 1797590154.976950000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 16.000 microseconds]
+    [Time delta from previous displayed frame: 16.000 microseconds]
+    [Time since reference or first frame: 3.223000 milliseconds]
+    Frame Number: 13
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 63921, Dst Port: 18083, Seq: 27, Ack: 203, Len: 0
+    Source Port: 63921
+    Destination Port: 18083
+    [Stream index: 0]
+    [Stream Packet Number: 13]
+    [Conversation completeness: Complete, WITH_DATA (31)]
+        ..0. .... = RST: Absent
+        ...1 .... = FIN: Present
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ·FDASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 27    (relative sequence number)
+    Sequence Number (raw): 1953727408
+    [Next Sequence Number: 28    (relative sequence number)]
+    Acknowledgment Number: 203    (relative ack number)
+    Acknowledgment number (raw): 3328257683
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x011 (FIN, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...1 = Fin: Set
+            [Expert Info (Chat/Sequence): Connection finish (FIN)]
+                [Connection finish (FIN)]
+                [Severity level: Chat]
+                [Group: Sequence]
+        [TCP Flags: ·······A···F]
+            [Expert Info (Note/Sequence): This frame undergoes the connection closing]
+                [This frame undergoes the connection closing]
+                [Severity level: Note]
+                [Group: Sequence]
+    Window: 6378
+    [Calculated window size: 408192]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 21581055, TSecr 3558638521
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 21581055
+            Timestamp echo reply: 3558638521
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.223000 milliseconds]
+        [Time since previous frame in this TCP stream: 16.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 f9 b1 46 a3 74 73 83 b0   ..........F.ts..
+0020  c6 61 2e 93 80 11 18 ea fe 28 00 00 01 01 08 0a   .a.......(......
+0030  01 49 4c ff d4 1c 83 b9                           .IL.....
+
+Frame 14: Packet, 56 bytes on wire (448 bits), 56 bytes captured (448 bits) on interface lo0, id 0
+    Section number: 1
+    Interface id: 0 (lo0)
+        Interface name: lo0
+        Interface description: Loopback
+    Encapsulation type: NULL/Loopback (15)
+    Arrival Time: Dec 18, 2026 18:35:54.976969000 CST
+    UTC Arrival Time: Dec 18, 2026 10:35:54.976969000 UTC
+    Epoch Arrival Time: 1797590154.976969000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 19.000 microseconds]
+    [Time delta from previous displayed frame: 19.000 microseconds]
+    [Time since reference or first frame: 3.242000 milliseconds]
+    Frame Number: 14
+    Frame Length: 56 bytes (448 bits)
+    Capture Length: 56 bytes (448 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: null:ip:tcp]
+    Character encoding: ASCII (0)
+Null/Loopback
+    Family: IP (2)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+    [Stream index: 0]
+Transmission Control Protocol, Src Port: 18083, Dst Port: 63921, Seq: 203, Ack: 28, Len: 0
+    Source Port: 18083
+    Destination Port: 63921
+    [Stream index: 0]
+    [Stream Packet Number: 14]
+    [Conversation completeness: Complete, WITH_DATA (31)]
+        ..0. .... = RST: Absent
+        ...1 .... = FIN: Present
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ·FDASS]
+    [TCP Segment Len: 0]
+    Sequence Number: 203    (relative sequence number)
+    Sequence Number (raw): 3328257683
+    [Next Sequence Number: 203    (relative sequence number)]
+    Acknowledgment Number: 28    (relative ack number)
+    Acknowledgment number (raw): 1953727409
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 6380
+    [Calculated window size: 408320]
+    [Window size scaling factor: 64]
+    Checksum: 0xfe28 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps: TSval 3558638521, TSecr 21581055
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3558638521
+            Timestamp echo reply: 21581055
+    [Timestamps]
+        [Time since first frame in this TCP stream: 3.242000 milliseconds]
+        [Time since previous frame in this TCP stream: 19.000 microseconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 13]
+        [The RTT to ACK the segment was: 19.000 microseconds]
+        [iRTT: 57.000 microseconds]
+    [Client Contiguous Streams: 1]
+    [Server Contiguous Streams: 1]
+
+0000  02 00 00 00 45 00 00 34 00 00 40 00 40 06 00 00   ....E..4..@.@...
+0010  7f 00 00 01 7f 00 00 01 46 a3 f9 b1 c6 61 2e 93   ........F....a..
+0020  74 73 83 b1 80 10 18 ec fe 28 00 00 01 01 08 0a   ts.......(......
+0030  d4 1c 83 b9 01 49 4c ff                           .....IL.
+
