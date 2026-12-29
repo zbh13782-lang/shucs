@@ -8,6 +8,16 @@
 
 ---
 
+## 参考资料
+
+本仓库的实现离不开以下仓库！
+
+https://github.com/Tristan0318/SHU-CES-Course-Files
+
+https://github.com/hunter23912/cs-specialized-courses
+
+https://github.com/Amadeus-1048/Course-Review
+
 ## 目录
 
 ### 专业核心课
