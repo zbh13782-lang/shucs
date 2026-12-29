@@ -42,3 +42,9 @@ cmake-build-*/
 *.[pP][pP][tT]
 .report_revision_*/
 /汇编语言/汇编实验/.codex-presentation/
+
+# Local lab work and archives that still contain the old demo password digest
+/网络实验/.codex-work/
+/网络实验/实验 2/代码.zip
+/网络实验/实验 2/实验附件.zip
+/网络实验/实验 3/实验过程/抓包记录/en0.pcapng
