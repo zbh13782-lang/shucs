@@ -79,6 +79,12 @@
 | [思政实践](思政实践/) | — | [志愿活动](思政实践/志愿活动.md) |
 | [ACM](acm/) | — | [说明](acm/README.md) |
 
+### 工具
+
+| 项目 | 标签 | 内容 |
+| --- | --- | --- |
+| [course-player](course-player/) | `JavaScript` | [通用选课助手用户脚本](course-player/Player.user.js) |
+
 ---
 
 ## 技术栈概览
