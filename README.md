@@ -83,7 +83,7 @@
 
 | 项目 | 标签 | 内容 |
 | --- | --- | --- |
-| [course-player](course-player/) | `JavaScript` | [通用选课助手用户脚本](course-player/Player.user.js) |
+| [选课助手](选课助手/) | `JavaScript` | [学校教务系统选课脚本](选课助手/Player.user.js) |
 
 ---
 
